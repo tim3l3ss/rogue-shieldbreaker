@@ -1,6 +1,6 @@
 # YOLO11 vs YOLO26 Benchmark for Pea-Plant Detection
 
-Trains, validates and benchmarks four detectors (yolo11n, yolo11s, yolo26n, yolo26s)
+Trains, validates and benchmarks four detectors (yolo11n, yolo11s, yolo11m, yolo26n, yolo26s, yolo26m)
 on a pea-plant dataset, logs accuracy / latency / power / energy to CSV, and exports
 weights (.pt and .onnx) for a Jetson Orin Nano.
 
@@ -22,7 +22,7 @@ Python version used: 3.11. `requirements.txt` pins the exact versions of
 torch, ultralytics, opencv-python and pynvml used in the experiment.
 
 ## Data
-The dataset is not stored in this repository, as placing all 1942 images here would not make sense. Instead, a sample image (pea_sample.jpg), the model weights (best.pt files) and the CSV with the results (desktop_thesis_benchmark.csv) that was generated after benchmark_desktop.py runs will be placed here.
+The dataset is not stored in this repository, as placing all 1942 images here would not make sense. Instead, a sample image (pea_sample.jpg), the model weights for the nano models (YOLO11n and YOLO26n best.pt files that fit within the 25 MB upload limit) and the CSV with the results (desktop_thesis_benchmark.csv) that was generated after benchmark_desktop.py runs will be placed here.
 
 ## Run
 ```bash
