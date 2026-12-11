@@ -22,7 +22,7 @@ Python version used: 3.11. `requirements.txt` pins the exact versions of
 torch, ultralytics, opencv-python and pynvml used in the experiment.
 
 ## Data
-The dataset is not stored in this repository, as placing all 1942 images here would not make sense. Instead, the weights (best.pt files) and the CSV with the results that was generated after benchmark_desktop.py runs will be placed here.
+The dataset is not stored in this repository, as placing all 1942 images here would not make sense. Instead, a sample image (pea_sample.jpg), the model weights (best.pt files) and the CSV with the results (desktop_thesis_benchmark.csv) that was generated after benchmark_desktop.py runs will be placed here.
 
 ## Run
 ```bash
