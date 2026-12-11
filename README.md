@@ -8,7 +8,7 @@ weights (.pt and .onnx) for a Jetson Orin Nano.
 - CPU: Intel Core Ultra 9 185H
 - GPU: NVIDIA RTX 4070 Laptop (8 GB VRAM)
 - RAM: 64 GB
-- OS / NVIDIA driver / CUDA: <fill in>
+- OS / NVIDIA driver / CUDA: Windows 11
 
 ## Setup
 ```bash
@@ -22,10 +22,7 @@ Python version used: 3.11. `requirements.txt` pins the exact versions of
 torch, ultralytics, opencv-python and pynvml used in the experiment.
 
 ## Data
-The dataset is not stored in this repository. Obtain it from <dataset source>, then:
-1. Edit the paths in `pea_plants.yaml` to point to your train / val / test folders.
-2. Place one representative image at `pea_sample.jpg` in the repository root
-   (used for the latency benchmark).
+The dataset is not stored in this repository, as placing all 1942 images here would not make sense. Instead, the weights (best.pt files) and the CSV with the results that was generated after benchmark_desktop.py runs will be placed here.
 
 ## Run
 ```bash
